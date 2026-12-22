@@ -24,7 +24,7 @@ Fixes I've submitted, now in review:
 
 ## What I work with
 
-- **Backend:** Python, Django, Django REST Framework, Flask, FastAPI, Celery
+- **Backend:** Python, Django, Django REST Framework, Flask, Celery
 - **Data:** PostgreSQL, MySQL, Redis
 - **AI:** OpenAI and Anthropic Claude APIs, structured data extraction, web scraping
 - **Operations:** Docker, AWS (EC2, RDS, S3), CI/CD, pytest
